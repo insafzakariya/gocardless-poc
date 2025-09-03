@@ -10,8 +10,7 @@ export class GocardlessService {
     this.client = gocardless(
       // We recommend storing your access token in an environment
       // variable for security
-      // process.env.GC_ACCESS_TOKEN,
-      'sandbox_sd6ATpPtc4BbKoHg0KLAFQxLLVN_nFdPUBpYegn2',
+      process.env.GC_ACCESS_TOKEN,
       // Change this to constants.Environments.Live when you're ready to go live
       constants.Environments.Sandbox,
     );
